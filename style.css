@@ -1,0 +1,4 @@
+/* Optional simple CSS for Streamlit (may require st.markdown to load) */
+.stApp {
+    font-family: 'Arial', sans-serif;
+}
